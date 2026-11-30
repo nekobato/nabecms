@@ -73,8 +73,7 @@ onBeforeUnmount(() => {
         </template>
         <p>{{ t("contents.reference_editor.retained") }}</p>
         <button v-for="pane in panes" :key="pane.key" type="button" class="entry-link" :disabled="busy" @click="navigate(pane)">
-          <span>{{ pane.modelName }}</span
-          ><strong>{{ pane.title ?? pane.entryId }}</strong>
+          <span>{{ pane.modelName }}</span><strong>{{ pane.title ?? pane.entryId }}</strong>
           <span v-if="pane.dirty">{{ t("contents.reference_editor.dirty") }}</span>
         </button>
       </ElPopover>
@@ -100,8 +99,7 @@ onBeforeUnmount(() => {
             <p>{{ t("contents.reference_editor.retained") }}</p>
             <p v-if="!dirtyPanes.length">{{ t("contents.reference_editor.no_changes") }}</p>
             <button v-for="pane in dirtyPanes" :key="pane.key" type="button" class="entry-link" :disabled="busy" @click="navigate(pane)">
-              <span>{{ pane.modelName }}</span
-              ><strong>{{ pane.title ?? pane.entryId }}</strong>
+              <span>{{ pane.modelName }}</span><strong>{{ pane.title ?? pane.entryId }}</strong>
               <span>{{ t("contents.reference_editor.dirty") }}</span>
             </button>
           </ElPopover>
