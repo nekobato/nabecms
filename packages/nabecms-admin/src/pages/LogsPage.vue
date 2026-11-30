@@ -164,16 +164,16 @@ onBeforeUnmount(() => {
                 <ElTableColumn :label="t('logs.audit.target')" min-width="200"
                   ><template #default="{ row }"
                     ><div class="identity">
-                      <span>{{ row.targetTable }}</span
-                      ><span class="secondary">{{ row.targetId }}</span>
+                      <span>{{ row.targetTable }}</span><span class="secondary">{{ row.targetId }}</span>
                     </div></template
                   ></ElTableColumn
                 >
                 <ElTableColumn :label="t('logs.audit.user')" min-width="160"
                   ><template #default="{ row }"
                     ><div class="identity">
-                      <span>{{ row.userName || t("logs.shared.unknown_user") }}</span
-                      ><span class="secondary">{{ row.userId || t("logs.shared.no_user") }}</span>
+                      <span>{{ row.userName || t("logs.shared.unknown_user") }}</span><span class="secondary">{{
+                        row.userId || t("logs.shared.no_user")
+                      }}</span>
                     </div></template
                   ></ElTableColumn
                 >
@@ -185,8 +185,9 @@ onBeforeUnmount(() => {
                 <ElTableColumn :label="t('logs.auth.user')" min-width="180"
                   ><template #default="{ row }"
                     ><div class="identity">
-                      <span>{{ row.userName || t("logs.shared.unknown_user") }}</span
-                      ><span class="secondary">{{ row.userId || t("logs.shared.no_user") }}</span>
+                      <span>{{ row.userName || t("logs.shared.unknown_user") }}</span><span class="secondary">{{
+                        row.userId || t("logs.shared.no_user")
+                      }}</span>
                     </div></template
                   ></ElTableColumn
                 >
@@ -205,8 +206,7 @@ onBeforeUnmount(() => {
                 <ElTableColumn :label="t('logs.revisions.entry')" min-width="220"
                   ><template #default="{ row }"
                     ><div class="identity">
-                      <span>{{ row.modelName || row.modelId || t("logs.shared.unavailable_target") }}</span
-                      ><span class="secondary">{{ row.entryId }}</span
+                      <span>{{ row.modelName || row.modelId || t("logs.shared.unavailable_target") }}</span><span class="secondary">{{ row.entryId }}</span
                       ><Button
                         v-if="row.modelId && row.entryStatus"
                         variant="link"
