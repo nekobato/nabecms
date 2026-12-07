@@ -24,6 +24,6 @@
     "@nekobato/nabecms-cli": "workspace:*",
     "drizzle-kit": "0.31.11",
     "npm-run-all2": "9.1.0",
-    "wrangler": "4.166.0"
+    "wrangler": "4.169.1"
   }
 }

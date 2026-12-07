@@ -19,10 +19,10 @@
   },
   "devDependencies": {
     "@nekobato/nabecms-cli": "workspace:*",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "drizzle-kit": "0.31.11",
     "typescript": "7.0.2",
-    "wrangler": "4.166.0"
+    "wrangler": "4.169.1"
   },
   "engines": {
     "node": "^24.22.3 || ^26.13.1",
